@@ -1,15 +1,14 @@
 ### Hola, soy Gabriel 👋
 
-Estudiante de Ingeniería en Informática en Duoc UC (7mo semestre, egreso 2026),
-enfocado en desarrollo de software, inteligencia artificial y cloud computing.
+Desarrollador backend. Termino Ingeniería en Informática en Duoc UC en 2027.
 
-**Stack:** Python · Java · Django · Spring Boot · SQL · Microsoft Azure · Google Cloud Platform
+**Trabajo con:** Python · Django · PostgreSQL · Docker · Java · Spring Boot
 
-**Proyectos destacados:**
-- [FERREMAS](https://github.com/Gegs1723/ferreteria) — arquitectura de microservicios para gestión de una ferretería
-- [Registrapp](https://github.com/Gegs1723/Registrapp) — app de registro de asistencia a clases
-- [botiscera](https://github.com/Gegs1723/botiscera) — app para verificar/encontrar negocios cercanos según tu ubicación
+**Proyectos**
+- [Punto Participa](https://github.com/Gegs-12358/Punto_Participa): actividades y asistencia para Duoc UC. Proyecto de título aprobado, con 812 pruebas.
+- [Kimanke](https://github.com/Gegs-12358/app-mapuzugun-fullstack): app gratuita para practicar mapuzugun. En beta.
+- [FERREMAS](https://github.com/Gegs-12358/ferreteria): tienda con microservicios en Django y Spring Boot.
 
-**Certificaciones:** Microsoft Azure (AI-900, AZ-900) · CertiProf (IA, GenAI, Ciberseguridad, Scrum) · Cisco Python Essentials
+**Certificaciones:** Azure AZ-900 y AI-900 · Scrum · Ciberseguridad · Python (Cisco)
 
 📫 Contacto: [LinkedIn](https://www.linkedin.com/in/gabriel-eduardo-gonz%C3%A1lez-soto-a22293293/)
